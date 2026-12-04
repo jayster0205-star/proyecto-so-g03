@@ -13,9 +13,9 @@
 - cat /etc/fstab
 
 **Evidencias:**
-- Captura del particionado manual.
-- Captura de los comandos.
-- Captura de los dos navegadores y los dos editores.
+-![](SPRINT1/imagenes/1.png.png)
+- ![](SPRINT1/imagenes/2.png)
+- ![](SPRINT1/imagenes/5.png)
 
 **Explicación:** Se verificó la instalación y la distribución de las particiones.
 
@@ -35,9 +35,9 @@
 - wget --version
 
 **Evidencias:**
-- Captura del particionado manual.
-- Captura de los comandos.
-- Captura de las herramientas instaladas.
+- ![](SPRINT1/imagenes/6.png)
+- ![](SPRINT1/imagenes/7.png)
+- ![](SPRINT1/imagenes/8.1.png)
 
 **Explicación:** Se verificaron las particiones y el funcionamiento de las herramientas.
 
@@ -51,9 +51,9 @@
 - ping
 
 **Evidencias:**
-- Captura de ip a en Fedora.
-- Captura de ip a en Ubuntu.
-- Captura de ping en ambos sentidos.
+- ![](SPRINT1/imagenes/9.png)
+- ![](SPRINT1/imagenes/10.png)
+- ![](SPRINT1/imagenes/11.png)
 
 **Explicación:** Se comprobó la comunicación entre las dos máquinas virtuales.
 
@@ -65,7 +65,7 @@
 - ssh usuario@IP_DE_UBUNTU
 
 **Evidencia:**
-- Captura de la sesión SSH abierta.
+- ![](SPRINT1/imagenes/12.png)
 
 **Explicación:** Se comprobó el acceso remoto desde la máquina gráfica a la de consola.
 
@@ -76,8 +76,7 @@
 **Nombre:** instalacion-limpia
 
 **Evidencias:**
-- Captura de Fedora.
-- Captura de Ubuntu.
+![](SPRINT1/imagenes/13.png)
 
 **Explicación:** Se guardó el estado de cada máquina después de la instalación.
 
