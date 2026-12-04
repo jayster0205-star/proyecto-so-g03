@@ -13,7 +13,7 @@
 - cat /etc/fstab
 
 **Evidencias:**
--![](SPRINT1/imagenes/1.png.png)
+-![](/imagenes/1.png.png)
 - ![](SPRINT1/imagenes/2.png)
 - ![](SPRINT1/imagenes/5.png)
 
