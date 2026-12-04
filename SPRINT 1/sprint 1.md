@@ -13,9 +13,7 @@
 - cat /etc/fstab
 
 **Evidencias:**
--![](/imagenes/1.png)
-- ![](SPRINT1/imagenes/2.png)
-- ![](SPRINT1/imagenes/5.png)
+en las imagenes
 
 **Explicación:** Se verificó la instalación y la distribución de las particiones.
 
@@ -35,9 +33,7 @@
 - wget --version
 
 **Evidencias:**
-- ![](SPRINT1/imagenes/6.png)
-- ![](SPRINT1/imagenes/7.png)
-- ![](SPRINT1/imagenes/8.1.png)
+en las imagenes
 
 **Explicación:** Se verificaron las particiones y el funcionamiento de las herramientas.
 
@@ -51,9 +47,7 @@
 - ping
 
 **Evidencias:**
-- ![](SPRINT1/imagenes/9.png)
-- ![](SPRINT1/imagenes/10.png)
-- ![](SPRINT1/imagenes/11.png)
+en las imagenes
 
 **Explicación:** Se comprobó la comunicación entre las dos máquinas virtuales.
 
@@ -65,7 +59,7 @@
 - ssh usuario@IP_DE_UBUNTU
 
 **Evidencia:**
-- ![](SPRINT1/imagenes/12.png)
+en las imagenes
 
 **Explicación:** Se comprobó el acceso remoto desde la máquina gráfica a la de consola.
 
@@ -76,7 +70,7 @@
 **Nombre:** instalacion-limpia
 
 **Evidencias:**
-![](SPRINT1/imagenes/13.png)
+en las imagenes
 
 **Explicación:** Se guardó el estado de cada máquina después de la instalación.
 
