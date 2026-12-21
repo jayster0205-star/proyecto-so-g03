@@ -1,0 +1,48 @@
+# Sprint 2 – Servicios
+## Grupo 03 – Sistemas Operativos
+
+### Descripción general
+
+Durante la Sprint 2 se realizaron diferentes actividades de administración y configuración de servicios en sistemas Linux, principalmente en Ubuntu Server y Fedora Workstation. Se trabajó con usuarios, permisos, seguridad, conexiones remotas, automatización mediante scripts, administración de procesos y Docker Engine.
+
+### Actividades realizadas
+
+**1. Usuarios y grupos**
+
+Se crearon usuarios para los integrantes del proyecto, se configuró el grupo `proyecto` y se establecieron permisos sobre la carpeta `/srv/proyecto`, permitiendo el acceso a los integrantes autorizados.
+
+**2. Sudo y permisos**
+
+Se configuraron usuarios con y sin privilegios administrativos. También se realizaron pruebas de permisos utilizando los comandos `chmod` y `chown`, identificando el funcionamiento del grupo administrativo `sudo` en Ubuntu.
+
+**3. Firewall**
+
+Se configuró el firewall para permitir conexiones SSH y controlar el acceso a los servicios. Se realizaron pruebas de conexión al puerto 8080 desde la máquina virtual gráfica y se comprobó el funcionamiento de las reglas del firewall.
+
+**4. Llave SSH y actualización**
+
+Se generó un par de llaves SSH en Fedora Workstation, se copió la llave pública a Ubuntu Server y se comprobó el acceso remoto sin contraseña. También se realizó la actualización del sistema operativo.
+
+**5. Script gráfico**
+
+Se desarrolló un script en Bash para realizar una tarea relacionada con archivos. Se incluyeron funciones, condiciones, ciclos y comentarios. Además, se creó un lanzador `.desktop` para ejecutar el script desde el entorno gráfico.
+
+**6. Script de consola**
+
+Se creó el script `respaldo.sh`, encargado de realizar copias de seguridad de la carpeta `/srv/proyecto`. Se implementaron validaciones de argumentos, mensajes informativos y códigos de salida para identificar errores.
+
+**7. Administración de procesos**
+
+Se utilizaron herramientas como `ps`, `top`, `pstree` y `pgrep` para consultar procesos. También se trabajó con `kill`, `pkill`, `nice` y `renice`, se consultó información del directorio `/proc` y se identificaron los estados R, S, T y Z. Para demostrar el estado zombi se desarrolló el programa `zombi.py` en Python.
+
+**8. Docker Engine**
+
+Se instaló y configuró Docker Engine en Ubuntu Server. Se habilitó el servicio, se agregó el usuario al grupo `docker` y se realizaron pruebas con `hello-world`, `docker version`, `docker ps` y `docker info`. También se identificó la ubicación donde Docker almacena sus datos.
+
+### Conclusión
+
+La Sprint 2 permitió fortalecer los conocimientos sobre administración de sistemas Linux, gestión de usuarios y permisos, configuración de servicios, automatización de tareas y manejo de procesos. Además, la instalación de Docker Engine permitió preparar el entorno para desarrollar las actividades de contenedores y Kubernetes correspondientes a la Sprint 3.
+
+### Evidencias
+
+En este repositorio se encuentran organizados los archivos de código, comandos y evidencias correspondientes a las actividades desarrolladas durante la Sprint 2.
