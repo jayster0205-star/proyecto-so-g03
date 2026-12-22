@@ -1,1 +1,12 @@
+# Kubernetes
 
+- Se verificó la versión de Minikube.
+- Se comprobó el estado de Minikube.
+- Se verificaron los nodos del clúster.
+- Se creó el archivo de configuración Deployment YAML.
+- Se creó un Deployment con dos réplicas.
+- Se verificaron los Pods creados.
+- Se ejecutaron comandos dentro de un Pod.
+- Se escaló el Deployment a cuatro réplicas.
+- Se eliminó uno de los Pods.
+- Se comprobó la recreación automática del Pod.
