@@ -17,3 +17,160 @@ En este Sprint 3 se realizaron las siguientes actividades:
 - Se comprobó la recreación automática de un Pod eliminado.
 enlace de youtube 
 TODO FUE HECHO EN UNA SOLA PC
+# Sprint 3 – Comandos utilizados
+
+## 01-Dockerfile
+
+### Instalación de Docker
+```bash
+sudo apt update
+sudo apt install docker.io -y
+sudo systemctl enable --now docker
+sudo usermod -aG docker juan
+exit
+id
+```
+
+### Creación del Dockerfile
+```bash
+mkdir -p ~/grupo03-docker
+cd ~/grupo03-docker
+nano Dockerfile
+```
+
+### Construcción y verificación de la imagen
+```bash
+docker build -t grupo03-fedora:1.0 .
+docker images
+head -n 3 Dockerfile
+```
+
+### Pruebas de herramientas y usuario
+```bash
+docker run --rm grupo03-fedora:1.0 git --version
+docker run --rm grupo03-fedora:1.0 curl --version
+docker run --rm grupo03-fedora:1.0 vim --version
+docker run --rm grupo03-fedora:1.0 gcc --version
+docker run --rm grupo03-fedora:1.0 whoami
+```
+
+## 02-Contenedor
+
+### Crear y ejecutar un contenedor
+```bash
+docker run -d --name grupo03-prueba grupo03-fedora:1.0 sleep infinity
+```
+
+### Consultar contenedores
+```bash
+docker ps
+docker ps -a
+```
+
+### Ejecutar comandos dentro del contenedor
+```bash
+docker exec grupo03-prueba whoami
+docker exec grupo03-prueba git --version
+```
+
+### Consultar registros e información
+```bash
+docker logs grupo03-prueba
+docker inspect grupo03-prueba
+```
+
+### Detener y eliminar el contenedor
+```bash
+docker stop grupo03-prueba
+docker rm grupo03-prueba
+docker ps -a
+```
+
+## 03-Docker-Hub
+
+### Iniciar sesión y etiquetar la imagen
+```bash
+docker login
+docker tag grupo03-fedora:1.0 juannandres/grupo03-fedora:1.0
+```
+
+### Publicar la imagen
+```bash
+docker push juannandres/grupo03-fedora:1.0
+```
+
+### Eliminar la imagen local y descargarla nuevamente
+```bash
+docker rmi juannandres/grupo03-fedora:1.0
+docker pull juannandres/grupo03-fedora:1.0
+docker images
+```
+
+## 04-Kubernetes
+
+### Verificar los recursos del sistema
+```bash
+free -h
+nproc
+df -h /
+docker --version
+```
+
+### Descargar e instalar Minikube
+```bash
+curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+ls -lh minikube-linux-amd64
+sudo install minikube-linux-amd64 /usr/local/bin/minikube
+rm minikube-linux-amd64
+minikube version
+```
+
+### Iniciar y verificar Minikube
+```bash
+minikube start --driver=docker
+minikube status
+minikube kubectl -- get nodes
+```
+
+### Crear el archivo Deployment
+```bash
+mkdir -p ~/grupo03-kubernetes
+cd ~/grupo03-kubernetes
+nano deployment.yaml
+cat deployment.yaml
+```
+
+### Crear y verificar el Deployment
+```bash
+minikube kubectl -- apply -f deployment.yaml
+minikube kubectl -- get deployments
+minikube kubectl -- get pods -o wide
+```
+
+### Ejecutar comandos dentro de un Pod
+```bash
+minikube kubectl -- exec -it NOMBRE_DEL_POD -- whoami
+minikube kubectl -- exec -it NOMBRE_DEL_POD -- git --version
+```
+
+### Escalar a cuatro réplicas
+```bash
+minikube kubectl -- scale deployment grupo03-deployment --replicas=4
+minikube kubectl -- get pods -o wide
+```
+
+### Eliminar un Pod y comprobar su recreación
+```bash
+minikube kubectl -- delete pod NOMBRE_DEL_POD
+minikube kubectl -- get pods -o wide
+```
+
+## Comandos adicionales para evidencias
+
+```bash
+date
+whoami
+hostname
+```
+
+**Nota:** Reemplaza `NOMBRE_DEL_POD` por el nombre real del Pod que aparece al ejecutar `get pods`. Los comandos de Docker Hub utilizan el
