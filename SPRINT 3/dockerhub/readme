@@ -1,1 +1,8 @@
+# Docker Hub
 
+- Se inició sesión en Docker Hub.
+- Se publicó la imagen en Docker Hub.
+- Se creó y verificó el repositorio público.
+- Se eliminó la imagen local.
+- Se descargó nuevamente la imagen desde Docker Hub.
+- Se verificó la imagen descargada.
