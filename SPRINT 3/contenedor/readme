@@ -1,1 +1,10 @@
 
+# Contenedores
+
+- Se creó y ejecutó un contenedor en segundo plano.
+- Se consultaron los contenedores activos.
+- Se ejecutaron comandos dentro del contenedor.
+- Se consultaron los registros del contenedor.
+- Se inspeccionó su configuración.
+- Se detuvo el contenedor.
+- Se eliminó el contenedor.
