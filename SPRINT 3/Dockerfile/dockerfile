@@ -1,1 +1,12 @@
 
+Dockerfile
+
+Se creó el Dockerfile utilizando Fedora como imagen base.
+
+Se instalaron Git, Curl, Vim y GCC.
+
+Se construyó la imagen Docker.
+
+Se verificó la creación de la imagen.
+
+Se comprobó la instalación de las herramientas y el usuario estudiante.
