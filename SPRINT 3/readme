@@ -1,1 +1,19 @@
 
+# Sprint 3 – Docker y Kubernetes
+
+En este Sprint 3 se realizaron las siguientes actividades:
+
+- Se creó un Dockerfile utilizando Fedora como imagen base.
+- Se instalaron las herramientas Git, Curl, Vim y GCC.
+- Se creó y ejecutó una imagen Docker.
+- Se realizaron pruebas de creación, ejecución, inspección y eliminación de contenedores.
+- Se publicó la imagen en Docker Hub.
+- Se comprobó la descarga de la imagen desde Docker Hub.
+- Se instaló y configuró Minikube.
+- Se creó un Deployment de Kubernetes con dos réplicas.
+- Se verificó el funcionamiento de los Pods.
+- Se ejecutaron comandos dentro de los Pods.
+- Se aumentó el Deployment a cuatro réplicas.
+- Se comprobó la recreación automática de un Pod eliminado.
+enlace de youtube 
+TODO FUE HECHO EN UNA SOLA PC
